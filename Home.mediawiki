@@ -1,0 +1,6 @@
+= unsorted notes =
+== notes to self ==
+=== Start doing Python? ===
+* Python is cross-platform. So are things like ffmpeg.<br />This way, I probably would not need to rewrite as much between Windows and Linux.
+* People around me sure use Python a lot. There must be a reason for that.
+* +1 language I know how to program in.
